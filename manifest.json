@@ -1,24 +1,24 @@
 {
-  "payload_version": "2.8",
+  "payload_version": "2.9",
   "launcher_version": "1.5",
-  "launcher_download_url": "https://github.com/vj3tgja/TruyvanKH-Release/releases/download/v2.8/Launcher.exe",
-  "launcher_sha256": "605c2890e09b13125e5b1e4a0d6d4f7f7dd7a7920bd54c33b11e56d4d3b385ec",
-  "launcher_size": 10690481,
-  "stub_download_url": "https://github.com/vj3tgja/TruyvanKH-Release/releases/download/v2.8/MatThan.exe",
-  "full_zip_url": "https://github.com/vj3tgja/TruyvanKH-Release/releases/download/v2.8/payload-full-v2.8.zip",
-  "full_zip_sha256": "738b1e7c0e9efed6ac72fc8f81427199d5c8bc821cb0962b373ec93b559e8012",
-  "full_zip_size": 85782504,
+  "launcher_download_url": "https://github.com/vj3tgja/TruyvanKH-Release/releases/download/v2.9/Launcher.exe",
+  "launcher_sha256": "0284db21b5507c4c8495609289ee3e2b5caed41fee7d24db7e543c563c55ce14",
+  "launcher_size": 10689298,
+  "stub_download_url": "https://github.com/vj3tgja/TruyvanKH-Release/releases/download/v2.9/MatThan.exe",
+  "full_zip_url": "https://github.com/vj3tgja/TruyvanKH-Release/releases/download/v2.9/payload-full-v2.9.zip",
+  "full_zip_sha256": "43b4ff86da9b948ec875c5bd898361bb86c168951e530e690b449f425bb628ff",
+  "full_zip_size": 116214705,
   "patch": {
-    "from_version": "2.7.1",
-    "url": "https://github.com/vj3tgja/TruyvanKH-Release/releases/download/v2.8/patch-from-v2.7.1.zip",
-    "sha256": "2ab9c0b5bea7a96e3e694b5262b899d2944401f796fb042f09b81a2e44a27943",
-    "size": 35619500
+    "from_version": "2.8",
+    "url": "https://github.com/vj3tgja/TruyvanKH-Release/releases/download/v2.9/patch-from-v2.8.zip",
+    "sha256": "391f59a6c0e48e2ad297db5dac3e104a7adb6914aaf557483f5983d65c480a6a",
+    "size": 38460749
   },
   "files": [
     {
       "path": "MatThan.exe",
-      "sha256": "9f7bca78e492da0b114b1741e513e6772bf9a79be88ceb7ae52fb654856de8b5",
-      "size": 6506837
+      "sha256": "5184da5c1f840c117815f68cf0e8853a53fa23410f25f40b8b2a74faa446cf1c",
+      "size": 9471788
     },
     {
       "path": "_internal/Mau bieu/01TGTV  mới nhất bắt đầu từ tháng 3.2026.docx",
@@ -32,8 +32,13 @@
     },
     {
       "path": "_internal/Mau bieu/02A.TGTT.pdf",
-      "sha256": "5420348bc7034ccdc9e32f459d3be24df967d0782973b15ff6d67f297ea8f4d0",
-      "size": 464352
+      "sha256": "83ba2f28b20386da765cdcc31c89bf4c0ae058ec90dc07d9b9e3e1fbdda4ce61",
+      "size": 451534
+    },
+    {
+      "path": "_internal/Mau bieu/07.TGTT.docx",
+      "sha256": "51f7c8a0ed2b4f0789bb01eab1161c9fee55f2531da7a6997b12cfa552e0943b",
+      "size": 87306
     },
     {
       "path": "_internal/Mau bieu/07A.TGTT.docx",
@@ -42,18 +47,13 @@
     },
     {
       "path": "_internal/Mau bieu/07A.TGTT.pdf",
-      "sha256": "16843f9d05e64e4cbd9ffbdc43d395badd1a177611164bac9fd0d01199b4426d",
-      "size": 198483
+      "sha256": "af1545466805645904cd8f0ffbef328fb25de6ca671388619099bef9555278f7",
+      "size": 219761
     },
     {
-      "path": "_internal/Mau bieu/07B.TGTT.docx",
-      "sha256": "6210455df46625195808ec58d39c514535382a704d91c42c28858f1558f41621",
-      "size": 122549
-    },
-    {
-      "path": "_internal/Mau bieu/07B.TGTT.pdf",
-      "sha256": "7954e407154807b7a02154ac4488204754a4fa2dc4f89a70a9d1f2b484fefb83",
-      "size": 486886
+      "path": "_internal/Mau bieu/10.TGTT.docx",
+      "sha256": "e67a3ba7a996382d7e4bc1a7c9251908dd429967986d3272c27cf1eb16944373",
+      "size": 72105
     },
     {
       "path": "_internal/Mau bieu/3.5. Mẫu 05.GDX Danh sách giải ngân tại GDX.xlsx",
@@ -82,8 +82,8 @@
     },
     {
       "path": "_internal/Mau bieu/Thông báo KL giao ban.docx",
-      "sha256": "7e601cee64a90730b8d1dbcf852fd04f4ed5e687241000c85737960f973875d3",
-      "size": 40306
+      "sha256": "ac703135f23bc57e2741d9cc3d18feeb8f5c33abc626024584303683d1af8218",
+      "size": 37563
     },
     {
       "path": "_internal/Mau bieu/~$ong bao cho vay.doc",
@@ -862,7 +862,7 @@
     },
     {
       "path": "_internal/base_library.zip",
-      "sha256": "cc169af1c640b79c0ae83fd45021080340e6b8e190fdf3c13d6242be24090a03",
+      "sha256": "9f6278bc47b5efe160ba18d5c5698912c944725b9709e0f2d0c21de347f7e807",
       "size": 1443565
     },
     {
@@ -1721,6 +1721,196 @@
       "size": 118272
     },
     {
+      "path": "_internal/numpy-2.4.6.dist-info/DELVEWHEEL",
+      "sha256": "0399822db132f754a7e3ba5eac8e564e4049b30df55d53bfeba6d38b812de58d",
+      "size": 462
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/INSTALLER",
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
+      "size": 4
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/METADATA",
+      "sha256": "b082c52ccbe3b880bae177c35171b52ed6c947f3ad71e3762f2723f60a411de0",
+      "size": 6608
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/RECORD",
+      "sha256": "33802016fb78fc8c2827c2cb1cf6976d6f3f9055cdbf1aabba01e34b1140ad4e",
+      "size": 129259
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/WHEEL",
+      "sha256": "25d2d35a173bde827e96a4c16068225689edaffbe1cf0cdba403a29ffd9bc532",
+      "size": 85
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/entry_points.txt",
+      "sha256": "ec26fade0c8bdac211a6c1dd003a65eb16885b925395423e93fcaa115af4052c",
+      "size": 220
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/licenses/LICENSE.txt",
+      "sha256": "a804dff0ead9fadc5293456410bcbfc32bf024be9c4513459663fb7b442d2341",
+      "size": 45831
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+      "sha256": "d544761558b510866c21f7e8a2d5716fca76e0b98117e3b6b86314db7244d150",
+      "size": 1039
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+      "sha256": "aea41976c720f91bd19725c16916a1ace40eb1ea42620d340e587a5de4bbcea0",
+      "size": 704
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+      "sha256": "d208152e2777ffd0126eacc1bd21c0320d69e4e6b622d21a2a12a47e8ef73763",
+      "size": 21155
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+      "sha256": "b0fd592d4ead563148e3977e7b589169d46a5ef2ff133c755a81af880a3fc919",
+      "size": 1441
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+      "sha256": "a732977853530066790c42817087f4829b518dd98d340c916acbfd227e39d3cb",
+      "size": 1542
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+      "sha256": "585483905b13d4b42f800c55ba99e89d6e2e33ccd5f503e201c07531d148ff41",
+      "size": 1573
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+      "sha256": "8db000e158c162e7249787852d8c69764706502ccee725c06641b31c1e95c8af",
+      "size": 1523
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+      "sha256": "19060ef465e1797d682ee0fc3081bd25ab1395e995e43d25c9d13c95d9a3cd6b",
+      "size": 2314
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/licenses/numpy/ma/LICENSE",
+      "sha256": "d78dbb208b80d92b4d333e41a4baae50d12444f46e53199fa7726a91de6e2da7",
+      "size": 1616
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/licenses/numpy/random/LICENSE.md",
+      "sha256": "b4bc2f4fa1c95778f1ed3dd8f14706bece399475b978f9f34b5d3cd72521b48a",
+      "size": 3582
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+      "sha256": "cf5619f25b112d5ce7c896efffc8e610bcb345dfadcc19f2c1460aa48fff2c9e",
+      "size": 2805
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+      "sha256": "92c10699884321f1c2947fe2a70ab23b0fbf1507f756d89dd08f38c61fc3d4fa",
+      "size": 2986
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+      "sha256": "41190663b77bee5302386495a07b7eabfbfa571aa0ae2f11da6764162062fc4f",
+      "size": 1176
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+      "sha256": "322ac46d870c8aeead6c53adcccc839296fb3c8e456eae155081297daf7f8013",
+      "size": 1540
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+      "sha256": "28cad82ce1379dc529df30da78ec012d7d0d1d576b03ddcb93388aee53659f59",
+      "size": 1253
+    },
+    {
+      "path": "_internal/numpy-2.4.6.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+      "sha256": "454ec7350e478e037061850b67395753b425b1cb0a34bbc26290b020bf89d763",
+      "size": 340
+    },
+    {
+      "path": "_internal/numpy.libs/libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+      "sha256": "63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080",
+      "size": 20415488
+    },
+    {
+      "path": "_internal/numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+      "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde",
+      "size": 575056
+    },
+    {
+      "path": "_internal/numpy/_core/_multiarray_tests.cp311-win_amd64.pyd",
+      "sha256": "adf0e01de577f4ccc2a11099c817cb41c8a78b6174175356dd62e745075cfac8",
+      "size": 64512
+    },
+    {
+      "path": "_internal/numpy/_core/_multiarray_umath.cp311-win_amd64.pyd",
+      "sha256": "4fb4c5d62a6bd766eea716350eaf5396580e33cf7dc159e305488d1b7d72dad2",
+      "size": 3703296
+    },
+    {
+      "path": "_internal/numpy/fft/_pocketfft_umath.cp311-win_amd64.pyd",
+      "sha256": "e22ee51c9761e8cb2e153efc321d09cb656c5573488e55167f69d6e070d22466",
+      "size": 276480
+    },
+    {
+      "path": "_internal/numpy/linalg/_umath_linalg.cp311-win_amd64.pyd",
+      "sha256": "8742391ee3d6dfb4a6e41418626bb45048b102e05229d424279ddefb877d9cd6",
+      "size": 112128
+    },
+    {
+      "path": "_internal/numpy/random/_bounded_integers.cp311-win_amd64.pyd",
+      "sha256": "418dc5293b11f83a70c63ef77c3c9ca0dc4b9f20c7fadb4625805480305ddcef",
+      "size": 220160
+    },
+    {
+      "path": "_internal/numpy/random/_common.cp311-win_amd64.pyd",
+      "sha256": "f2cdbaa3d3d0dd8f5b74b7b4630470d609be4e4d31f8e37f8681e6c3c5aca895",
+      "size": 169984
+    },
+    {
+      "path": "_internal/numpy/random/_generator.cp311-win_amd64.pyd",
+      "sha256": "91f53ff9a803213ea5fa38b73be057b448be1728b4a353586d10f08d4f2c021c",
+      "size": 608768
+    },
+    {
+      "path": "_internal/numpy/random/_mt19937.cp311-win_amd64.pyd",
+      "sha256": "e66de88dbf0b9a2ae67576cf2f4e7c220e10729d445403787bc8b58f4e8a6750",
+      "size": 84992
+    },
+    {
+      "path": "_internal/numpy/random/_pcg64.cp311-win_amd64.pyd",
+      "sha256": "16e4f9401783c502d82bce06263d98c985c841f3115d301741b22413bbbff851",
+      "size": 96768
+    },
+    {
+      "path": "_internal/numpy/random/_philox.cp311-win_amd64.pyd",
+      "sha256": "56c44540e500dfb820e5a75004b5cf9945a648a87d0e40d64672325dd22fa3c1",
+      "size": 79872
+    },
+    {
+      "path": "_internal/numpy/random/_sfc64.cp311-win_amd64.pyd",
+      "sha256": "23f03f25c5528ca51c11846bcbb5aaaee7c1c518897249865c47dca913c43863",
+      "size": 59392
+    },
+    {
+      "path": "_internal/numpy/random/bit_generator.cp311-win_amd64.pyd",
+      "sha256": "eafa63966c1b3e34397bec8fef991dee5a7944b09058b38afd9f2de40acfd141",
+      "size": 165888
+    },
+    {
+      "path": "_internal/numpy/random/mtrand.cp311-win_amd64.pyd",
+      "sha256": "6f8a3d3ce835c6cd4fea9e4425b757b268ad69b0cef201a225f6cbd1b453182a",
+      "size": 512512
+    },
+    {
       "path": "_internal/oracledb-26.1.0.dist-info/INSTALLER",
       "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
       "size": 4
@@ -2016,6 +2206,561 @@
       "size": 199448
     },
     {
+      "path": "_internal/pymupdf-1.26.5.dist-info/COPYING",
+      "sha256": "40e60697600535eabfb5ae05f72829d88cfe8d02dd4792f5a754f6f51dabe55b",
+      "size": 64
+    },
+    {
+      "path": "_internal/pymupdf-1.26.5.dist-info/INSTALLER",
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
+      "size": 4
+    },
+    {
+      "path": "_internal/pymupdf-1.26.5.dist-info/METADATA",
+      "sha256": "f033e1279988ab1df90d17cccb92e12d45a5ff8e815281080b916a952625fb6e",
+      "size": 3417
+    },
+    {
+      "path": "_internal/pymupdf-1.26.5.dist-info/README.md",
+      "sha256": "a9604f9fba936c23d0b354b92965c0fe231455b16298ddaad069c22d600b7e95",
+      "size": 2223
+    },
+    {
+      "path": "_internal/pymupdf-1.26.5.dist-info/RECORD",
+      "sha256": "aa8ee38e3b72f442a84803fc1971d205a9b654880223b0fa69678922bcb35928",
+      "size": 17024
+    },
+    {
+      "path": "_internal/pymupdf-1.26.5.dist-info/REQUESTED",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "_internal/pymupdf-1.26.5.dist-info/WHEEL",
+      "sha256": "3ea6cc89efe8c645fbb5747a1b1ea8ff383a772486860eb0c42186ba875280b3",
+      "size": 84
+    },
+    {
+      "path": "_internal/pymupdf-1.26.5.dist-info/entry_points.txt",
+      "sha256": "f4d707fc25641d5b8b3711354d86dfc17c0295590c70cf3dd133132770b97c30",
+      "size": 51
+    },
+    {
+      "path": "_internal/pymupdf/__init__.py",
+      "sha256": "3ea4e34c0b6659532e5b500cdec63d4a5c4ace403f14e5ce8aa974ba7bbce0e2",
+      "size": 941381
+    },
+    {
+      "path": "_internal/pymupdf/__main__.py",
+      "sha256": "ee1f25bdcb8cd50ddc945a8c4a9730f68bca779b72bc4cd9a1167cb75df967a7",
+      "size": 41920
+    },
+    {
+      "path": "_internal/pymupdf/_apply_pages.py",
+      "sha256": "54021791461ca5933353084fce8b0782224edd1a5f31df605c98600472e5ef8d",
+      "size": 7821
+    },
+    {
+      "path": "_internal/pymupdf/_build.py",
+      "sha256": "fba0130b4d80555a1e2f0df01440c5fdccd1f5a12558b17834e4db5926e77d73",
+      "size": 270
+    },
+    {
+      "path": "_internal/pymupdf/_extra.pyd",
+      "sha256": "14bad23ffce29687d7e9bd1ed38961016eafa1296385aa966b4ff05b1f1f7bd5",
+      "size": 198144
+    },
+    {
+      "path": "_internal/pymupdf/_mupdf.pyd",
+      "sha256": "059cd72d96f072769c49ee9451c68f14cf80cdc759f6634efc0ab1de96e5c778",
+      "size": 14098944
+    },
+    {
+      "path": "_internal/pymupdf/_wxcolors.py",
+      "sha256": "9a390772c82e36869c636ba0b0e6227c6f45d4d1a265c33de112ee46b97935c4",
+      "size": 21095
+    },
+    {
+      "path": "_internal/pymupdf/extra.py",
+      "sha256": "3bed85a100f562ba4bbdc35ff376183ab2a0f8183c4f990d9e729b25aa9a2ed7",
+      "size": 6725
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/classes.h",
+      "sha256": "ccf7e2ebfd9550718b156e585a4a100309544123eec9cfe3942994edcdc311a8",
+      "size": 686348
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/classes2.h",
+      "sha256": "d44a93ae5f57a08035fe2d40d148cfdd922278914d8070457ac63e5631fd389d",
+      "size": 474803
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/exceptions.h",
+      "sha256": "f8a94473f9470c5866fcbb28451452e7357d1b686ede9488cb80791ec7421512",
+      "size": 2197
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/extra.h",
+      "sha256": "bdd4d215bfb19796f61f3f96de9c991c2bb30f1a8e10399934b4c50aa45f5a0e",
+      "size": 6228
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz.h",
+      "sha256": "fbdaf1de1ad73a48c7c1d1078104576fd2c2c509e893a08ce9ba840f86075c7a",
+      "size": 2814
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/archive.h",
+      "sha256": "2e0a149092bb6c19978e3e5c1a02e45ad6686b7146211a8ff5d449bc94945d4e",
+      "size": 12309
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/band-writer.h",
+      "sha256": "44be4eca94818d624772bec2eea3d9912734a6c631a1f0ece0af379b3d44dfa9",
+      "size": 3759
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/barcode.h",
+      "sha256": "09a410abcc3fbea1df69939af2bed8d077df146905298022ab2e47c43ecd90d3",
+      "size": 4245
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/bidi.h",
+      "sha256": "67785fc4662c2176b06a5bc43c057902286aba003cd3041020d5aa29a89bf48f",
+      "size": 2510
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/bitmap.h",
+      "sha256": "1a8fad7b399b82630b83a44951c50802f5581c69ba0c62af61fdda3857fba5cd",
+      "size": 5350
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/buffer.h",
+      "sha256": "45df0d0b6a404a388f64ad669d3c92b47852711c50890474beed62d961d75c63",
+      "size": 7652
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/color.h",
+      "sha256": "b0e31325689d5347f0fa39e0770cfa465f49178cb777cb60d8e6071c62de3545",
+      "size": 12898
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/compress.h",
+      "sha256": "ab336a35dad5c56e1cf8b62a70727086081ce11e0082c0c207dc52b80a2ac7f7",
+      "size": 5188
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/compressed-buffer.h",
+      "sha256": "4cec63441089eac89ea77197b82077682a740625782a555f48980c653ef3f24b",
+      "size": 4643
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/config.h",
+      "sha256": "a8fab13d7d149e9e5258bbbfee05c606c53bbcde6e5e92a5980cbb754d868e0f",
+      "size": 8025
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/context.h",
+      "sha256": "c11a64ec936dbc1b595184ff9a1cc5864a6688e29fc20b53da9318efaf94def9",
+      "size": 29649
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/crypt.h",
+      "sha256": "b450f276736931a98595c20ba397f05a742237563e6a5a14113a60b9dcaaa546",
+      "size": 6750
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/deskew.h",
+      "sha256": "537342f379f7ac930dfc93a121fe9f3983478f897489a9de9eb78c95625759f5",
+      "size": 1442
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/device.h",
+      "sha256": "9fa3018d85c29363fd2471b49f6f13f912a536692ee3286863481915e23ca87f",
+      "size": 22930
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/display-list.h",
+      "sha256": "c98b57de844757c0c50a38c16b210357e70b99db51156d921891fffa3c6f2e9a",
+      "size": 4954
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/document.h",
+      "sha256": "682a2d9ba6780347072fde974b5c6003f0058005391ceb8e8ab6ffebca0ed14d",
+      "size": 34854
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/export.h",
+      "sha256": "f93587a7b608eeb8396d83a060c3721b13951942c9dd2465c6d47314b0113d2c",
+      "size": 1689
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/filter.h",
+      "sha256": "173b32b75dac41c6661782e1fc283e55621d9e607571ef2bb71bd830b529731f",
+      "size": 8104
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/font.h",
+      "sha256": "ec5faa6de76c677d2a14580c5bf548922262524b52b3b91b6d8f2f033e3d0f6b",
+      "size": 24970
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/geometry.h",
+      "sha256": "daff6edfbda38c888ee0e0e90d9e00c4b13594ac34c323d7d458f3f50bddae6a",
+      "size": 20913
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/getopt.h",
+      "sha256": "27ea89de11d5be647d9f5994bfbc68bad50752f6c6bbce7f34c2ef135851e261",
+      "size": 4934
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/glyph-cache.h",
+      "sha256": "e45eeb4a37a3f6fc3e3410cb992774cddc29b14ea8923b850f11c1dada74c4c3",
+      "size": 3417
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/glyph.h",
+      "sha256": "8d28fe8eca52390351d1cfd58bdaad98758daa483a1b14890bf16ce1a138ecb4",
+      "size": 2397
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/hash.h",
+      "sha256": "dabd114f9476b54a75c4368624fda367ed52b8bef510140dee55cf1ca74ef72c",
+      "size": 4107
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/heap-imp.h",
+      "sha256": "29fd176fa89d50b117b2b56fcd53d3ce20514feb3ec185fe6916e0e5d60a3523",
+      "size": 4514
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/heap.h",
+      "sha256": "36392e523b8b51d6259c001dcae7a7e0c134af4b2b5fae45411a904ae07c549f",
+      "size": 5171
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/image.h",
+      "sha256": "55dc681330e73da7ee981bf48f9387355343bdd0bc049582fbd372f93af74a51",
+      "size": 14696
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/json.h",
+      "sha256": "d399be259e5c589c8beec3b9b41038251f4837c2add27854fe6ba82385df3223",
+      "size": 3263
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/link.h",
+      "sha256": "ccc11438759247393d9dddaf9026920e400d24e346cd8915cc35946a6f766c35",
+      "size": 4129
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/log.h",
+      "sha256": "e319a159d830b81b45a9b7f5d8e5217ca8014f81cb10439d59e66a1e323e0917",
+      "size": 1961
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/outline.h",
+      "sha256": "f1254a48e6553ce878fe7a78f48e6d80318784be680b735a429a7a375fdfaaf4",
+      "size": 8028
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/output-svg.h",
+      "sha256": "1b3eaeb0f0778bf62eabda7b1b142e4240259cd1adb2d0bba8f4ecdf2bb17cb9",
+      "size": 2285
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/output.h",
+      "sha256": "1779cbbeca7d8cbd3974dfc28ef9e9de62c05ceacf7a6f88a092115b0177516d",
+      "size": 13656
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/path.h",
+      "sha256": "02badeafe14e1ac7407eba3984e636bcd6adc5188f3a3daa7532eb65aa5f283b",
+      "size": 13786
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/pixmap.h",
+      "sha256": "d5c15387c736f28b8c40e22d154184d98b57764877e05be46c4a246a1e895fc9",
+      "size": 16187
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/pool.h",
+      "sha256": "0dd407348d7f4cf05e330f3f1dbbb3e69cb8f967e4bace20db0b4951a35d4b47",
+      "size": 2075
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/separation.h",
+      "sha256": "d8df4cb980c86ba8c3e67e11a4e8cfa962649f4e6f2a496a1839b511241cabdd",
+      "size": 4603
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/shade.h",
+      "sha256": "74f1e40ab5f10faadaec0d92441ab10d2e1aa09bf4f43e90d9d3557ab3c7f9cb",
+      "size": 6211
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/store.h",
+      "sha256": "bf3a29039908745131714a84f8602faf8f2b772de23b7532c5cc6296b1545588",
+      "size": 14139
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/story-writer.h",
+      "sha256": "1b7f9e778667b7c7e390f3e142f9cceb788d103861380574aa9eb15fac530d3e",
+      "size": 6916
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/story.h",
+      "sha256": "774d15d23dd1efb428a8a5e6a2f141d584e24c6b6a3eccd1256ac49e1100fdbe",
+      "size": 7681
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/stream.h",
+      "sha256": "29636766752fa8145c5c67451245cedde38c21c46222ff7a87828c3ed0bc04c7",
+      "size": 16512
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/string-util.h",
+      "sha256": "34011f7301ca57336f7c339556af0df8087646cf75f871f71fd66af00520a0a9",
+      "size": 9169
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/structured-text.h",
+      "sha256": "58bf16769c4422f87f2385ed3e853050714cb755665680816fc67903cfd7f415",
+      "size": 23693
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/system.h",
+      "sha256": "115f5a667d4fc5d5a3b3a65ec6f2c09bd3433ee659167354a462cc1d407a255a",
+      "size": 14720
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/text.h",
+      "sha256": "174b56b21d13fe18246427dd68d712b0a81c254fbc17cd48154d023a4c1195c9",
+      "size": 6456
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/track-usage.h",
+      "sha256": "a25792ab5670596a8cb00ca4bc52aac5c4c60470d0a568e643845114bb1d072a",
+      "size": 1707
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/transition.h",
+      "sha256": "07951b7fd6e3fd65a8a9ad3922721d93defcf95460eab474ecfbb16ad7eee7ac",
+      "size": 2188
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/tree.h",
+      "sha256": "e36e427266db0748fd3c5b6ae12e13c0b9445af2d310c27dda685e5e8116585f",
+      "size": 1983
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/types.h",
+      "sha256": "3f458b09794660dc954ab76f8e546074b528647a6d13f582937e5892c59ed9fd",
+      "size": 1470
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/util.h",
+      "sha256": "8fe9a9e5ee6a1ce601330cd88355fd544b75b89a5839658cb8566c593b879af7",
+      "size": 7716
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/version.h",
+      "sha256": "12a28d53f3af7a7158dd7f8ba33e97a92dd1a9360b735fb95f877733ecf47b8c",
+      "size": 1202
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/write-pixmap.h",
+      "sha256": "8b0670d84f3e81dd148838c3ab61a021c484fc4d7bead4251636342ba6abdc82",
+      "size": 15787
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/writer.h",
+      "sha256": "503fc0373fa8cf12a2b382d37d390dc911dddad32dba57055b91645f98d90219",
+      "size": 11015
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/fitz/xml.h",
+      "sha256": "c396b59a3ef64125d2b148ed46316dec30fca232ba6a4869a9a6b4f3d5e68b7e",
+      "size": 12792
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/functions.h",
+      "sha256": "3022192b221838a0de50e1548477c080c0a3a16532e9802e8f42f3998007c3e9",
+      "size": 525757
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/helpers/mu-office-lib.h",
+      "sha256": "cb1bc9e41f747354eee6caaaf1de8ee1d21924ee3c641bd75a5bb913a6d54811",
+      "size": 22192
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/helpers/mu-threads.h",
+      "sha256": "f594589fe460ff4d968c74eda602fa03d806b94f122169be18cd49417e09f210",
+      "size": 5774
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/helpers/pkcs7-openssl.h",
+      "sha256": "abcde00552f4ba1ffc193113c34356b7210090bd12e1079e5933c1d27c824577",
+      "size": 2231
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/html.h",
+      "sha256": "dfb3e031f7c6fd07920bcdebb76f4197d20fc8239da780c2e11198b9f9df6cbc",
+      "size": 1885
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/internal.h",
+      "sha256": "d4901345995927c17d5492308e5ab355aecfb9962c6f41e6cb1693e4f8151926",
+      "size": 918
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/memento.h",
+      "sha256": "312a318d0270fb6a7dc4f92fb8f9f95606983c2e648db0730629ef4ad64e7179",
+      "size": 17041
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf.h",
+      "sha256": "1b31e9a7ef52807a8ce361e52a778e3361644b616e0eb39ee44f9f3c10e646c8",
+      "size": 1692
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/annot.h",
+      "sha256": "279b0b9b0a280c61c80bfa3cb211a5c5e85eba49ce12bb2341369156fc6e498a",
+      "size": 34824
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/clean.h",
+      "sha256": "f5817f91b12031210d8a55de68fb10c884463645e68a9d22404ff024505c21f1",
+      "size": 2278
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/cmap.h",
+      "sha256": "4f515c014f9b315e743e10c670fdaeae823fa44f1deed8ef676d671ee973eeb1",
+      "size": 3782
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/crypt.h",
+      "sha256": "e546987708e80e0f65163d4ba773ec3368f6d3a8566a4dc38f192ee5feacbea6",
+      "size": 4548
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/document.h",
+      "sha256": "23c21b97da0122d8aaa369097d180fa5f1c608247c0f8cd1a708ae433920d90f",
+      "size": 27844
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/event.h",
+      "sha256": "27fc16c1e10772f553073bb103b73f8cebf5a5fd9c08494ac02b243baf750ea6",
+      "size": 4777
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/font.h",
+      "sha256": "312a29f8a537aa3a8c49b547f990103549d33d3caea4193939ee17bcc3bef345",
+      "size": 5385
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/form.h",
+      "sha256": "91969646a2d9cead53f9be1d3e8cd8109023709572e9ef5556aa2cac5a57cdb2",
+      "size": 15059
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/image-rewriter.h",
+      "sha256": "5b88863d0fc086fa32659776949791c97537bf8407ce360f63203588b8e0c46f",
+      "size": 3399
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/interpret.h",
+      "sha256": "dfafb375713011b3adee54d92b10c7fea6a99be355b678cf8c6bada015f36885",
+      "size": 19662
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/javascript.h",
+      "sha256": "8d7d4df45bec5a339bced3cf6caef0fb262ffff762d4c2381c3888a44cb27764",
+      "size": 1823
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/name-table.h",
+      "sha256": "5fae5369bdaab4a4470006638c09029167504b52e6937f0e856948fa7a40cb6f",
+      "size": 20652
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/object.h",
+      "sha256": "9e7b8989f3f1acdc839dfdeef8f4556c8f3de02798b6a18839df34fe7f2b5249",
+      "size": 20505
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/page.h",
+      "sha256": "54c9e9a20264790a352699a4dc9fe2d5a839193d66505e47aa1be81194a6e8a2",
+      "size": 11680
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/parse.h",
+      "sha256": "b29d100caca46cf0d261f911384a4c097399d02e301e2316a2e114ebe2bbc12f",
+      "size": 2581
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/recolor.h",
+      "sha256": "284afd1764a75be4b7a7ddae9d3291b6526d84a2375e5918f7168e014b871930",
+      "size": 1563
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/resource.h",
+      "sha256": "7c573b51ef8c2d03d9b8c9b3a42a6729e963a39e268e95a12ffa51cdd2595583",
+      "size": 6197
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/xref.h",
+      "sha256": "2c4fa005d9cd9b2a8ef07c22479a14605337ee58f7cd3141530da78a03c36630",
+      "size": 11797
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/pdf/zugferd.h",
+      "sha256": "99adf5e050ccdfb24576dab245830b8011bc171c339087911344e96cd5d44fcf",
+      "size": 1616
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/include/mupdf/ucdn.h",
+      "sha256": "872446ff16664050594bc1e6c2b4a95a35f5c1c9a65565430efa8c286235ca75",
+      "size": 14378
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/lib/libmuthreads.lib",
+      "sha256": "df555a4be4d1f761b8b09f8a249be8689dd6ac8ce7f4c7d4201e4c487ff33251",
+      "size": 24920
+    },
+    {
+      "path": "_internal/pymupdf/mupdf-devel/lib/mupdfcpp64.lib",
+      "sha256": "7a80310025b0319dd5c3f9eadf53f9be33f79170fa4e34a58afa7f3d811015ae",
+      "size": 3640746
+    },
+    {
+      "path": "_internal/pymupdf/mupdf.py",
+      "sha256": "d2bdd544b86eb42c5c58a3a5845044a92408325e00f48b13f6e9be9b27374b1a",
+      "size": 2474619
+    },
+    {
+      "path": "_internal/pymupdf/mupdfcpp64.dll",
+      "sha256": "7b52dd1b0b0a25ce8a05e0726cd3243468409db9b7b1d3f93ac6fed03806cfc6",
+      "size": 24830976
+    },
+    {
+      "path": "_internal/pymupdf/pymupdf.py",
+      "sha256": "69cb0911ce3252c940335a64aa01c53170a59488fca880f0867de18af69d9f6f",
+      "size": 66
+    },
+    {
+      "path": "_internal/pymupdf/table.py",
+      "sha256": "3baec23531938d376555b32707fc99186dc2dbf3f5d6807e164eed80fbc33ccd",
+      "size": 91458
+    },
+    {
+      "path": "_internal/pymupdf/utils.py",
+      "sha256": "7bf09b85e3d72b718deb33c7807a1f12cf3b4b36c9fbb9df5acab45152dba81e",
+      "size": 38863
+    },
+    {
       "path": "_internal/pyodbc.cp311-win_amd64.pyd",
       "sha256": "6f3a08315d6be95bd07e0d678a14bbb03af071ff5934e1e66c857cce439b1bdc",
       "size": 133120
@@ -2059,12 +2804,20 @@
       "path": "_internal/win32/_win32sysloader.pyd",
       "sha256": "8ad2e21cd1a627fa36f082ce0b71f81c91f9d3825908a520072245a2545e1be1",
       "size": 15872
+    },
+    {
+      "path": "_internal/win32/win32pdh.pyd",
+      "sha256": "d804e65654e9b20c41c04ed6aad48cd24a1951b90f1938abef50b155de63a374",
+      "size": 33792
+    },
+    {
+      "path": "_internal/yaml/_yaml.cp311-win_amd64.pyd",
+      "sha256": "d01ff509b275a4ca7bae680b7e3688225ff11c2d0da1895d02c9c50da1848e62",
+      "size": 263680
     }
   ],
   "deleted": [
-    "_internal/Mau bieu/02A.TGTT.doc",
-    "_internal/Mau bieu/07A.TGTT.doc",
-    "_internal/Mau bieu/07B.TGTT.doc",
-    "_internal/Mau bieu/Thong bao cho vay.doc"
+    "_internal/Mau bieu/07B.TGTT.docx",
+    "_internal/Mau bieu/07B.TGTT.pdf"
   ]
 }
