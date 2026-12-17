@@ -1,29 +1,34 @@
 {
-  "payload_version": "2.9",
-  "launcher_version": "1.5",
-  "launcher_download_url": "https://github.com/vj3tgja/TruyvanKH-Release/releases/download/v2.9/Launcher.exe",
-  "launcher_sha256": "0284db21b5507c4c8495609289ee3e2b5caed41fee7d24db7e543c563c55ce14",
-  "launcher_size": 10689298,
-  "stub_download_url": "https://github.com/vj3tgja/TruyvanKH-Release/releases/download/v2.9/MatThan.exe",
-  "full_zip_url": "https://github.com/vj3tgja/TruyvanKH-Release/releases/download/v2.9/payload-full-v2.9.zip",
-  "full_zip_sha256": "43b4ff86da9b948ec875c5bd898361bb86c168951e530e690b449f425bb628ff",
-  "full_zip_size": 116214705,
+  "payload_version": "2.9.1",
+  "launcher_version": "1.6",
+  "launcher_download_url": "https://github.com/vj3tgja/TruyvanKH-Release/releases/download/v2.9.1/Launcher.exe",
+  "launcher_sha256": "ddf9210a1b3dbee917b397e27b9419f4aaaff840412929d5ac277cd5f8e4333c",
+  "launcher_size": 10689165,
+  "stub_download_url": "https://github.com/vj3tgja/TruyvanKH-Release/releases/download/v2.9.1/MatThan.exe",
+  "full_zip_url": "https://github.com/vj3tgja/TruyvanKH-Release/releases/download/v2.9.1/payload-full-v2.9.1.zip",
+  "full_zip_sha256": "77c655cef09dbf3f8c463ffe0fe764929a2b452421fc2d5bea8cee44b7d47ea5",
+  "full_zip_size": 116636561,
   "patch": {
-    "from_version": "2.8",
-    "url": "https://github.com/vj3tgja/TruyvanKH-Release/releases/download/v2.9/patch-from-v2.8.zip",
-    "sha256": "391f59a6c0e48e2ad297db5dac3e104a7adb6914aaf557483f5983d65c480a6a",
-    "size": 38460749
+    "from_version": "2.9",
+    "url": "https://github.com/vj3tgja/TruyvanKH-Release/releases/download/v2.9.1/patch-from-v2.9.zip",
+    "sha256": "4cfa78ae49a485c49fc8329a0ae3645fa8eb2372209b67605e873994856985be",
+    "size": 10116125
   },
   "files": [
     {
       "path": "MatThan.exe",
-      "sha256": "5184da5c1f840c117815f68cf0e8853a53fa23410f25f40b8b2a74faa446cf1c",
-      "size": 9471788
+      "sha256": "29c0444abf83d5f0468330514b51827fbaa9daa62ee08b21d06d57bd9a4a895b",
+      "size": 9483834
     },
     {
       "path": "_internal/Mau bieu/01TGTV  mới nhất bắt đầu từ tháng 3.2026.docx",
       "sha256": "8faab495dfa8e476c95bbd9da0b29099e0a0755b0e1c54ff5ef19a40681afabc",
       "size": 66801
+    },
+    {
+      "path": "_internal/Mau bieu/02.TGTT.pdf",
+      "sha256": "5079d07a921f44d17afed978f6533136b8c00ecc9dea9b12bb2fdbbe62d6f767",
+      "size": 367596
     },
     {
       "path": "_internal/Mau bieu/02A.TGTT.docx",
@@ -59,6 +64,11 @@
       "path": "_internal/Mau bieu/3.5. Mẫu 05.GDX Danh sách giải ngân tại GDX.xlsx",
       "sha256": "a31f845949bc1badf1c83c26d2d3e43b739afd95d42151789a8fbe0769075d94",
       "size": 23035
+    },
+    {
+      "path": "_internal/Mau bieu/HD_GQVL.docx",
+      "sha256": "37820f0993bb4c12740978451693034b661b2bca3878eb3fc65333215f70f87f",
+      "size": 59163
     },
     {
       "path": "_internal/Mau bieu/MAU 06 MOI.xlsx",
@@ -862,7 +872,7 @@
     },
     {
       "path": "_internal/base_library.zip",
-      "sha256": "9f6278bc47b5efe160ba18d5c5698912c944725b9709e0f2d0c21de347f7e807",
+      "sha256": "98c7148d631af0a2b6452ebfad2170e637676561667ab48da6e00b71277e6063",
       "size": 1443565
     },
     {
@@ -2816,8 +2826,5 @@
       "size": 263680
     }
   ],
-  "deleted": [
-    "_internal/Mau bieu/07B.TGTT.docx",
-    "_internal/Mau bieu/07B.TGTT.pdf"
-  ]
+  "deleted": []
 }
